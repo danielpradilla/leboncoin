@@ -5,6 +5,13 @@
     <title>Le Bon Coin query</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <script data-cfasync="false" async src="https://www.googletagmanager.com/gtag/js?id=G-XYG5QF5DZL"></script>
+    <script data-cfasync="false">
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XYG5QF5DZL', {page_location: location.origin + location.pathname});
+    </script>
     <link rel="stylesheet" href="bower_components/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
